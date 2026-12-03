@@ -7,7 +7,7 @@ cask "aiusage" do
   desc "Menu bar app showing token usage and estimated cost of local AI coding tools"
   homepage "https://github.com/euzin/aiusage"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "AIUsage.app"
 
